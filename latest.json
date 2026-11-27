@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.4.0",
   "url": "https://github.com/practicashop/releases/releases/latest",
-  "notes": "Engelse versie, meer logica en autotechniek, meetvragen die de app nakijkt en een overzicht voor de docent"
+  "notes": "Breadboard, bussystemen (CAN, CAN FD, LIN, FlexRay, SENT, K-lijn, PSI5) met busanalyse en storingen, resolver en 24 V-boordnet"
 }
